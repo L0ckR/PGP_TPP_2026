@@ -1,0 +1,3 @@
+n,family,device,blocks,threads,repeats,median_ms
+16000000,ascending,cpu,1,32,1,770.567592
+16000000,ascending,gpu,128,256,1,1.67728
