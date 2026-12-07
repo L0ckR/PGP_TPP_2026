@@ -12,7 +12,7 @@
 | ЛР 6 | 1 · Заряженные частицы, CUDA и OpenGL | [labs/06](labs/06) | [PDF](reports/lab-06.pdf) · [DOCX](reports/lab-06.docx) |
 | КР | 9 · Трассировка лучей для гексаэдра, додекаэдра и икосаэдра | [coursework](coursework) | [PDF](reports/coursework.pdf) · [DOCX](reports/coursework.docx) |
 
-[Анимация курсовой в MP4](coursework/media/orbit.mp4) · [10 ракурсов сцены](coursework/media/frames.jpg) · [замеры времени рендеринга](coursework/benchmarks.csv). В ролике 72 кадра при 24 кадрах/с.
+[Видео курсовой в Google Drive](https://drive.google.com/file/d/1a6J70E4qywYcWqJMfzjTOfmBYDM6yH4n/view?usp=drivesdk) · [Исходный MP4](coursework/media/orbit.mp4) · [Кадр в полном разрешении](coursework/media/orbit-preview.png). Полный облёт занимает 10 секунд при 2560 × 1440 и 60 кадрах/с. Для эксперимента из отчёта сохранены [10 исходных ракурсов](coursework/media/frames.jpg) и [замеры](coursework/benchmarks.csv).
 
 [Условия, шаблоны, примеры и вопросы к защите](references/README.md) взяты из материалов преподавателя. Файлы CSV рядом с решениями содержат измеренные времена. Локальные тесты и замеры выполнены на RTX 4070 Ti SUPER под WSL 2. Сервер курса использует GTX 1650.
 

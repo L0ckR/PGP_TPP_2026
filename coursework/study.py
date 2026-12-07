@@ -140,7 +140,7 @@ def make_animation(renderer):
             "yuv420p",
             "-movflags",
             "+faststart",
-            str(MEDIA / "orbit.mp4"),
+            str(MEDIA / "orbit-study.mp4"),
         ]
         with subprocess.Popen(cmd, stdin=subprocess.PIPE) as encoder:
             for i in range(frames):
