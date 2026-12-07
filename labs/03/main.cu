@@ -18,7 +18,7 @@ struct ClassSamples {
 __constant__ ClassSamples classes[32];
 
 // The distance to the exact sample mean is numerator / count².
-__host__ __device__ static U64 numerator(uchar4 p, const ClassSamples& c) {
+__host__ __device__ static inline U64 numerator(uchar4 p, const ClassSamples& c) {
     const long long dr = p.x * c.count - c.r;
     const long long dg = p.y * c.count - c.g;
     const long long db = p.z * c.count - c.b;
